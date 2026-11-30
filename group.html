@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Группа — Сайт Алексея Панюкова</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-layout">
+    <header class="site-header">
+      <div id="logo">Алексей Панюков</div>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+          <li><a href="friends.html">Друзья</a></li>
+          <li><a href="hobbies.html">Увлечения</a></li>
+          <li><a href="group.html" aria-current="page">Группа</a></li>
+          <li><a href="sps.html">SPS</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <nav class="side-nav">
+      <h3>Разделы</h3>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">Обо мне</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Увлечения</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="sps.html">SPS</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="card">
+        <h1>Моя учебная группа</h1>
+        <p>Группа <span class="highlight">ПИЖ-б-о-26-2</span>, направление «Программная инженерия». Дружная и активная.</p>
+      </section>
+
+      <section class="card">
+        <h2>Студенты группы</h2>
+        <div class="cards-grid">
+          <div class="card"><p>Алексей</p></div>
+          <div class="card"><p>Артём</p></div>
+          <div class="card"><p>Ярослав</p></div>
+          <div class="card"><p>Игорь</p></div>
+          <div class="card"><p>Владимир</p></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Регистрация студента</h2>
+        <form action="#" method="post" enctype="multipart/form-data" class="reg-form">
+          <fieldset>
+            <legend>Личные данные</legend>
+            <label for="first-name">Имя:</label>
+            <input type="text" id="first-name" name="first_name" required minlength="2">
+            <label for="last-name">Фамилия:</label>
+            <input type="text" id="last-name" name="last_name" required minlength="2">
+            <label for="birth-date">Дата рождения:</label>
+            <input type="date" id="birth-date" name="birth_date" required>
+            <fieldset>
+              <legend>Пол</legend>
+              <label><input type="radio" name="gender" value="male" required> Мужской</label>
+              <label><input type="radio" name="gender" value="female"> Женский</label>
+            </fieldset>
+            <label for="country">Страна:</label>
+            <select id="country" name="country" required>
+              <option value="">-- Выберите страну --</option>
+              <option value="ru">Россия</option>
+              <option value="kz">Казахстан</option>
+              <option value="by">Беларусь</option>
+            </select>
+          </fieldset>
+          <fieldset>
+            <legend>Безопасность</legend>
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" required minlength="6">
+            <label for="confirm-password">Подтверждение пароля:</label>
+            <input type="password" id="confirm-password" name="confirm_password" required minlength="6">
+            <label for="photo">Фото:</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
+          </fieldset>
+          <label class="checkbox-label">
+            <input type="checkbox" name="agreement" required> Согласен на обработку данных
+          </label>
+          <button type="submit" class="btn">Зарегистрироваться</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Расписание занятий</h2>
+        <button id="toggle-schedule" class="btn" style="margin-bottom: 1rem;">Скрыть расписание</button>
+        <div id="schedule-block" class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">День</th><th scope="col">Время</th><th scope="col">Предмет</th></tr>
+            </thead>
+            <tbody>
+              <tr><td rowspan="2">Понедельник</td><td>09:00</td><td>Введение во frontend-разработку</td></tr>
+              <tr><td>10:40</td><td>Математический анализ</td></tr>
+              <tr><td rowspan="2">Вторник</td><td>09:00</td><td>С++</td></tr>
+              <tr><td>10:40</td><td>Физ-ра</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Время: <span id="clock" style="font-family: monospace; font-weight: bold;"></span></p>
+      <p>&copy; 2026, Панюков Алексей Юрьевич</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

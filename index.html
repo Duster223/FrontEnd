@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная — Сайт Алексея Панюкова</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-layout">
+    <header class="site-header">
+      <div id="logo">Алексей Панюков</div>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+          <li><a href="friends.html">Друзья</a></li>
+          <li><a href="hobbies.html">Увлечения</a></li>
+          <li><a href="group.html">Группа</a></li>
+          <li><a href="sps.html">SPS</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <nav class="side-nav">
+      <h3>Разделы</h3>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">Обо мне</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Увлечения</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="sps.html">SPS</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="card">
+        <h1>Здравствуйте! Рад приветствовать на моей странице</h1>
+        <p>Меня зовут <strong>Алексей</strong>. Я студент 1 курса СКФУ по направлению <em>«Программная инженерия»</em>.</p>
+        <p>Надеюсь стать хорошим специалистом в своей области!</p>
+        <button id="show-greeting" class="btn" style="margin-top: 1rem;">Показать приветствие</button>
+      </section>
+
+      <section class="card">
+        <h2>Разделы сайта</h2>
+        <div class="features cards-grid">
+          <div class="card"><h3>Обо мне</h3><p>Биография и навыки</p></div>
+          <div class="card"><h3>Друзья</h3><p>Список друзей</p></div>
+          <div class="card"><h3>Увлечения</h3><p>Хобби</p></div>
+          <div class="card"><h3>Группа</h3><p>Информация о группе</p></div>
+        </div>
+      </section>
+
+      <!-- ЛР 8: Интерактивный слайдер -->
+      <section class="card">
+        <h2>Галерея (Слайдер)</h2>
+        <img id="slider-img" src="https://via.placeholder.com/800x300/0a66c2/ffffff?text=Slide+1" alt="Слайд" style="width: 100%; border-radius: 8px; margin-bottom: 1rem;">
+        <div style="display: flex; gap: 1rem;">
+          <button id="prev-slide" class="btn">Назад</button>
+          <button id="next-slide" class="btn">Вперед</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Подписка на новости</h2>
+        <form id="newsletter-form" action="#" method="post" class="newsletter-form">
+          <label for="newsletter-email">Ваш Email:</label>
+          <input type="email" id="newsletter-email" name="email" placeholder="example@mail.ru" required>
+          <button type="submit" class="btn">Подписаться</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Время: <span id="clock" style="font-family: monospace; font-weight: bold;"></span></p>
+      <p>&copy; 2026, Панюков Алексей Юрьевич</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

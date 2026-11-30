@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPS — Архитектура сложной программной системы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="sps">
+  <div class="page-layout">
+    <header class="site-header">
+      <div id="logo">Алексей Панюков</div>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+          <li><a href="friends.html">Друзья</a></li>
+          <li><a href="hobbies.html">Увлечения</a></li>
+          <li><a href="group.html">Группа</a></li>
+          <li><a href="sps.html" aria-current="page">SPS</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <nav class="side-nav">
+      <h3>Разделы</h3>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">Обо мне</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Увлечения</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="sps.html">SPS</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="card">
+        <h1>Архитектура сложной программной системы</h1>
+        <p>Информационная панель мониторинга <span class="tech-term">SPS</span> — демонстрация стилизации технической документации в рамках профиля «Инженерия сложных программных систем».</p>
+      </section>
+
+      <section>
+        <h2>Архитектурные слои</h2>
+        <button id="toggle-infra" class="btn" style="margin-bottom: 1rem;">Скрыть инфраструктурный слой</button>
+        <div class="sps-layers">
+          <div class="card"><h3>Presentation Layer</h3><p>UI/UX, клиентские приложения</p></div>
+          <div class="card"><h3>Business Layer</h3><p>Микросервисы, API Gateway</p></div>
+          <div class="card"><h3>Data Layer</h3><p>Базы данных, кэш, очереди</p></div>
+          <div class="card" id="infra-layer"><h3>Infrastructure Layer</h3><p>Docker, Kubernetes, CI/CD</p></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Реестр компонентов</h2>
+        <label for="filter-component">Фильтр по слою:</label>
+        <select id="filter-component" style="margin-bottom: 1rem;">
+          <option value="all">Все</option>
+          <option value="presentation">Presentation</option>
+          <option value="business">Business Logic</option>
+          <option value="data">Data</option>
+        </select>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Слой</th><th scope="col">Компонент</th><th scope="col">Технология</th><th scope="col">Статус</th></tr>
+            </thead>
+            <tbody>
+              <tr class="component-row" data-type="presentation"><td>Presentation</td><td>Web UI</td><td>React</td><td class="status-normal">Active</td></tr>
+              <tr class="component-row" data-type="presentation"><td>Presentation</td><td>Mobile UI</td><td>React Native</td><td class="status-warning">Warning</td></tr>
+              <tr class="component-row" data-type="business"><td>Business Logic</td><td>API Gateway</td><td>Node.js</td><td class="status-normal">Active</td></tr>
+              <tr class="component-row" data-type="business"><td>Business Logic</td><td>Message Bus</td><td>RabbitMQ</td><td class="status-alarm">Alarm</td></tr>
+              <tr class="component-row" data-type="data"><td>Data</td><td>Database</td><td>PostgreSQL 16</td><td class="status-normal">Active</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Конфигурация компонента</h2>
+        <form id="config-form" action="#" method="post">
+          <fieldset>
+            <legend>Параметры</legend>
+            <label for="comp-name">Имя компонента:</label>
+            <input type="text" id="comp-name" name="comp_name" required>
+            <label for="comp-type">Тип:</label>
+            <select id="comp-type" name="comp_type">
+              <option value="service">Сервис</option>
+              <option value="gateway">Шлюз</option>
+              <option value="database">База данных</option>
+            </select>
+            <label for="port">Порт:</label>
+            <input type="number" id="port" name="port" min="1024" max="65535" value="8080" required>
+            <label for="comp-comment">Комментарий:</label>
+            <textarea id="comp-comment" name="comment" rows="3"></textarea>
+            <button type="submit" class="btn">Применить</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Мониторинг телеметрии</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Время</th><th scope="col">Датчик</th><th scope="col">Значение</th><th scope="col">Ед. изм.</th><th scope="col">Статус</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>10:00:01</td><td>Температура</td><td>45.2</td><td>°C</td><td class="status-normal">Норма</td></tr>
+              <tr class="row-alarm"><td>10:00:04</td><td>Температура</td><td>87.5</td><td>°C</td><td class="status-alarm">Тревога</td></tr>
+              <tr><td>10:00:05</td><td>Вибрация</td><td>0.02</td><td>g</td><td class="status-normal">Норма</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Время: <span id="clock" style="font-family: monospace; font-weight: bold;"></span></p>
+      <p>&copy; 2026, Панюков Алексей Юрьевич</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

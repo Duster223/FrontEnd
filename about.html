@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обо мне — Сайт Алексея Панюкова</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-layout">
+    <header class="site-header">
+      <div id="logo">Алексей Панюков</div>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html" aria-current="page">Обо мне</a></li>
+          <li><a href="friends.html">Друзья</a></li>
+          <li><a href="hobbies.html">Увлечения</a></li>
+          <li><a href="group.html">Группа</a></li>
+          <li><a href="sps.html">SPS</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <nav class="side-nav">
+      <h3>Разделы</h3>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">Обо мне</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Увлечения</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="sps.html">SPS</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="card">
+        <h1>Обо мне</h1>
+        <p>Меня зовут <strong>Алексей Панюков</strong>. Студент 1 курса СКФУ.</p>
+        <button id="toggle-details" class="btn">Скрыть подробности</button>
+        
+        <div id="details-block" style="margin-top: 1rem;">
+          <p>Направление: 09.03.04 «Программная инженерия».</p>
+          <p>Место учёбы: Институт цифрового развития, кафедра инфокоммуникаций.</p>
+          <p>Цель — стать специалистом в области frontend-разработки.</p>
+        </div>
+      </section>
+
+      <div class="about">
+        <section class="card">
+          <h2>Навыки</h2>
+          <ol>
+            <li><strong>HTML5</strong><ul><li>Семантические теги</li><li>Списки и таблицы</li></ul></li>
+            <li><strong>CSS3</strong><ul><li>Селекторы</li><li>Flexbox и Grid</li></ul></li>
+            <li><strong>JavaScript</strong><ul><li>Синтаксис</li><li>DOM и события</li></ul></li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Ключевые качества</h2>
+          <h3>Ответственность</h3><p>Выполняю задачи в срок.</p>
+          <h3>Обучаемость</h3><p>Быстро осваиваю новое.</p>
+          <h3>Командная работа</h3><p>Умею работать в коллективе.</p>
+        </section>
+      </div>
+
+      <section class="card">
+        <h2>Мои навыки (Таблица)</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Уровень владения технологиями</caption>
+            <thead>
+              <tr><th scope="col">Навык</th><th scope="col">Уровень</th><th scope="col">Год освоения</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>HTML5</td><td>Продвинутый</td><td>2025</td></tr>
+              <tr><td>CSS3</td><td>Средний</td><td>2025</td></tr>
+              <tr><td>JavaScript</td><td>Базовый</td><td>2026</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Время: <span id="clock" style="font-family: monospace; font-weight: bold;"></span></p>
+      <p>&copy; 2026, Панюков Алексей Юрьевич</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Друзья — Сайт Алексея Панюкова</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-layout">
+    <header class="site-header">
+      <div id="logo">Алексей Панюков</div>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+          <li><a href="friends.html" aria-current="page">Друзья</a></li>
+          <li><a href="hobbies.html">Увлечения</a></li>
+          <li><a href="group.html">Группа</a></li>
+          <li><a href="sps.html">SPS</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <nav class="side-nav">
+      <h3>Разделы</h3>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">Обо мне</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Увлечения</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="sps.html">SPS</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="card">
+        <h1>Мои друзья</h1>
+        <p>У меня есть замечательные друзья — каждый интересная личность.</p>
+        <button id="add-friend" class="btn" style="margin-top: 1rem;">Добавить друга</button>
+      </section>
+
+      <section class="card">
+        <h2>Список друзей и интересы</h2>
+        <div class="cards-grid" id="friends-grid">
+          <div class="card"><h3>Тамерлан</h3><p>Программирование, Киберспорт</p></div>
+          <div class="card"><h3>Алим</h3><p>Музыка, Гитара</p></div>
+          <div class="card"><h3>Артём</h3><p>Спорт, Футбол</p></div>
+          <div class="card"><h3>Ярослав</h3><p>Рисование, Дизайн</p></div>
+          <div class="card"><h3>Игорь</h3><p>Путешествия, Фотография</p></div>
+          <div class="card"><h3>Вова</h3><p>Игры на ПК, Сборка ПК</p></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Контакты друзей</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Имя</th><th scope="col">Телефон</th><th scope="col">Email</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Тамерлан</td><td>+7 (900) 111-22-33</td><td>tam@mail.ru</td></tr>
+              <tr><td>Алим</td><td>+7 (900) 222-33-44</td><td>alim@mail.ru</td></tr>
+              <tr><td>Артём</td><td>+7 (900) 333-44-55</td><td>art@mail.ru</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Время: <span id="clock" style="font-family: monospace; font-weight: bold;"></span></p>
+      <p>&copy; 2026, Панюков Алексей Юрьевич</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

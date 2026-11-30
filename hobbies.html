@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Увлечения — Сайт Алексея Панюкова</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-layout">
+    <header class="site-header">
+      <div id="logo">Алексей Панюков</div>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+          <li><a href="friends.html">Друзья</a></li>
+          <li><a href="hobbies.html" aria-current="page">Увлечения</a></li>
+          <li><a href="group.html">Группа</a></li>
+          <li><a href="sps.html">SPS</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <nav class="side-nav">
+      <h3>Разделы</h3>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">Обо мне</a></li>
+        <li><a href="friends.html">Друзья</a></li>
+        <li><a href="hobbies.html">Увлечения</a></li>
+        <li><a href="group.html">Группа</a></li>
+        <li><a href="sps.html">SPS</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="card">
+        <h1>Мои увлечения</h1>
+        <p>В свободное время занимаюсь тем, что приносит удовольствие и развитие.</p>
+      </section>
+
+      <section class="card">
+        <h2>Список увлечений</h2>
+        <div class="cards-grid">
+          <div class="card"><h3>Игры на ПК</h3><p>Стратегии, Шутеры, Симуляторы</p></div>
+          <div class="card"><h3>Сборка ПК</h3><p>Подбор комплектующих, Сборка</p></div>
+          <div class="card"><h3>Велосипед</h3><p>Городские прогулки, Велоспорт</p></div>
+          <div class="card"><h3>Готовка</h3><p>Выпечка, Горячие блюда, Десерты</p></div>
+        </div>
+      </section>
+
+      <!-- ЛР 8: Галерея -->
+      <section class="card">
+        <h2>Фотогалерея</h2>
+        <img id="gallery-main" src="https://via.placeholder.com/600x300/0a66c2/ffffff?text=Hobby+1" alt="Увлечение" style="width: 100%; border-radius: 8px; margin-bottom: 1rem;">
+        <div style="display: flex; gap: 1rem;">
+          <img class="thumbnail active" src="https://via.placeholder.com/150x80/0a66c2/ffffff?text=Hobby+1" alt="1" width="150">
+          <img class="thumbnail" src="https://via.placeholder.com/150x80/0e7490/ffffff?text=Hobby+2" alt="2" width="150">
+          <img class="thumbnail" src="https://via.placeholder.com/150x80/15803d/ffffff?text=Hobby+3" alt="3" width="150">
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Оценка увлечений</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Название</th><th scope="col">Описание</th><th scope="col">Оценка</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Игры на ПК</td><td>Стратегии и шутеры</td><td>10/10</td></tr>
+              <tr><td>Сборка ПК</td><td>Подбор комплектующих</td><td>9/10</td></tr>
+              <tr><td>Велосипед</td><td>Городские прогулки</td><td>8/10</td></tr>
+              <tr><td>Готовка</td><td>Выпечка и десерты</td><td>10/10</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Время: <span id="clock" style="font-family: monospace; font-weight: bold;"></span></p>
+      <p>&copy; 2026, Панюков Алексей Юрьевич</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
